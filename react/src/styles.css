@@ -5,23 +5,23 @@
   --sub-align: left;
   --title-fg: #ffffff;
   --sub-fg: #47986f;
-  --header-bg: #000000;
+  --header-bg: #62ff9c;
   --header-fg: #ffffff;
   --menu-bg: #f1f5f9;
   --menu-fg: #1e293b;
-  --accent: #36c5b6;
+  --accent: #4ddb82;
   --hd-bg1: #ffd5b8;
-  --hd-bg2: #ffffff;
-  --hd-bg3: #98ffbe;
+  --hd-bg2: #67ffee;
+  --hd-bg3: #5fff9a;
   --page-bg: #ffffff;
-  --header-h: 71px;
+  --header-h: 79px;
   --menu-w: 158px;
 }
 * { box-sizing: border-box; }
 html, body { height: 100%; margin: 0; }
 body { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", Meiryo, sans-serif; color: #1f2937; background: var(--page-bg); }
 .site { display: flex; flex-direction: column; min-height: 100%; }
-.site-header { min-height: 28px; position: sticky; top: 0; z-index: 20; background: var(--header-bg) url("/images/タイトル_thumb.png") center / 35% auto no-repeat; color: var(--header-fg); padding: 16px 24px; height: var(--header-h); display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+.site-header { min-height: 28px; position: sticky; top: 0; z-index: 20; background: var(--header-bg) url("/images/タイトル_thumb_2.png") center / 35% auto no-repeat; color: var(--header-fg); padding: 16px 24px; height: var(--header-h); display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
 .site-header h1 { margin: 0; font-size: var(--title-size); text-align: var(--title-align); color: var(--title-fg, var(--header-fg)); }
 .site-header p { margin: 4px 0 0; font-size: var(--sub-size); text-align: var(--sub-align); color: var(--sub-fg, var(--header-fg)); opacity: .85; }
 .site-body { flex: 1; display: flex; min-height: 0; background: linear-gradient(to right, var(--menu-bg) var(--menu-w), transparent 0); }   /* メニューの背景を、縦いっぱいに */
