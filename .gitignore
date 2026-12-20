@@ -1,0 +1,16 @@
+# Common ignores for Work Explorer Pro
+__pycache__/
+node_modules/
+dist/
+build/
+*.py[cod]
+.venv/
+.gemini/
+*.log
+.DS_Store
+Thumbs.db
+favorites.json
+tab_sets.json
+files/*.json
+files/schedule.json
+files/.trash/
