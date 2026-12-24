@@ -68,6 +68,11 @@ audio[data-ap] { display: block; width: 100%; max-width: 480px; height: 56px; bo
 .site-content a { color: var(--accent); }
 .site-content a.dw-btn { display: inline-block; padding: .5em 1.2em; margin: .2em .3em .2em 0; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; line-height: 1.4; cursor: pointer; }
 .site-content .dw-box { border: 2px solid var(--accent); border-radius: 8px; padding: .6em 1em; margin: 1em 0; background: rgba(127, 127, 127, .06); }
+.site-content .dw-box[data-shape="square"] { border-radius: 0; }
+.site-content .dw-box[data-shape="pill"] { border-radius: 28px; padding-left: 1.5em; padding-right: 1.5em; }
+.site-content .dw-box[data-shape="parallelogram"] { border-radius: 0; clip-path: polygon(4% 0, 100% 0, 96% 100%, 0 100%); padding-left: 1.8em; padding-right: 1.8em; }
+.site-content .dw-box[data-shape="cut"] { border-radius: 0; clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%); padding-right: 2.2em; }
+.site-content .dw-box[data-border="0"] { border-color: transparent; }
 .site-content .dw-box > :first-child { margin-top: 0; }
 .site-content .dw-box > :last-child { margin-bottom: 0; }
 .site-content a.dw-btn:hover { filter: brightness(1.1); }
